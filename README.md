@@ -14,3 +14,8 @@ So, let's go!
 Ok, this was an easy one! Fiddled a bit with getting the top 3, but kind of managed with clean dirty code 😅. Had a few work interruptions (where Python was throwing 137s, heh 😜; not that I write it, just manage it). All in all, pretty easy day and a good warmup. Too many lines of code, but excited to see what's next! 😎
 
 Update: my coop partner solved in a minute in R. 🙈 But we'll see when we get to the hard stuff if R can hold a candle to natural brain superiority 😎🧙‍♂️🚀
+
+
+## Day 2
+
+Pretty nice puzzle! Didn't expect part 2 at all, but it was relatively easy (the do spell out the slution for you, soooo.... 🙈)¸. COde is much shorter and I did it in less time than Day 1 (that seems to be a recurring trend 🤔). Much more satisfying than Day 1 though. Feeling pretty good about myself so I'm going into Day 3 with great vibes! 😎🚀
