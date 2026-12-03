@@ -19,3 +19,7 @@ Update: my coop partner solved in a minute in R. 🙈 But we'll see when we get 
 ## Day 2
 
 Pretty nice puzzle! Didn't expect part 2 at all, but it was relatively easy (the do spell out the slution for you, soooo.... 🙈)¸. COde is much shorter and I did it in less time than Day 1 (that seems to be a recurring trend 🤔). Much more satisfying than Day 1 though. Feeling pretty good about myself so I'm going into Day 3 with great vibes! 😎🚀
+
+## Day 3
+
+Phew, I needed a bit more than an hour for this. Feel kinda stupid and proud at the same time! 😅 For the better part of part 2 (heh), the logic was correct, just that dumb 'continue' condition was wrong somehow... damn indexes 🫩. Overall I really liked it, simple and fiddly in a good way! Onwards to victory! 🚀🚀🚀
