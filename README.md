@@ -30,5 +30,5 @@ This one is a bit tricky, managed to do part 1, but part 2 takes too long. 😅 
 
 ## Day 5
 
-I really like this one, lots of fun settign up the microwave machine! 😎🚀 First part classic DFS, then I had to swithc to BFS for part 2. Which makes me wonder, did I completely miss the intended method for Day 4, since I used the same algorithms there??? 🤔🤔
-Anyway, this was the most enjoyable day so far! 😎🚀 Day 4 will haev to wait for better days when I have the time and willpower to do it (almost) from scratch. 😅
+I really liked this one, lots of fun setting up the microwave machine! 😎🚀 First part classic DFS, then I had to switch to BFS for part 2. Which makes me wonder, did I completely miss the intended method for Day 4, since I used the same algorithms there??? 🤔🤔
+Anyway, this was the most enjoyable day so far! 😎🚀 Day 4 will have to wait for better days when I have the time and willpower to do it (almost) from scratch. 😅
