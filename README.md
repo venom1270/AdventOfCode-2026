@@ -32,3 +32,7 @@ This one is a bit tricky, managed to do part 1, but part 2 takes too long. 😅 
 
 I really liked this one, lots of fun setting up the microwave machine! 😎🚀 First part classic DFS, then I had to switch to BFS for part 2. Which makes me wonder, did I completely miss the intended method for Day 4, since I used the same algorithms there??? 🤔🤔
 Anyway, this was the most enjoyable day so far! 😎🚀 Day 4 will have to wait for better days when I have the time and willpower to do it (almost) from scratch. 😅
+
+## Day 6
+
+A fun one. Actually rebuilt the whole grid, I assume that was the intended way. Did not bother with any "fancy" magical solution 😅. Took me almost 2 hours though - silly stupid bugs mostly. But we continue! 😎🚀
