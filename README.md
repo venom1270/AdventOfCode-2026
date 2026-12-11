@@ -36,3 +36,11 @@ Anyway, this was the most enjoyable day so far! 😎🚀 Day 4 will have to wait
 ## Day 6
 
 A fun one. Actually rebuilt the whole grid, I assume that was the intended way. Did not bother with any "fancy" magical solution 😅. Took me almost 2 hours though - silly stupid bugs mostly. But we continue! 😎🚀
+
+## Day 7
+
+??? Maybe I forgot to push day 7?
+
+## Day 8
+
+Part 1 easy, but that's because part is is an (obvious) wall. Did not manage part 2 yet, maybe I can gather all my brain cells to do some thinking, or fail trying... 😅 Until then, try to  bruteforce 😎
